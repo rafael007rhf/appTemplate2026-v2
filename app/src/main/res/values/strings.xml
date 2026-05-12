@@ -1,6 +1,11 @@
 <resources>
-    <string name="app_name">AndroidAppTemplate</string>
-    <string name="title_home">Home</string>
-    <string name="title_dashboard">Dashboard</string>
-    <string name="title_notifications">Notifications</string>
+    <string name="app_name">RafaelHub</string>
+    <string name="title_home">Projetos</string>
+    <string name="title_dashboard">Adicionar</string>
+    <string name="title_notifications">Insights</string>
+    <string name="title_profile">Perfil</string>
+    <string name="title_itens">Central de Projetos</string>
+    <string name="owner_name">Rafael Henrique Freire</string>
+    <string name="owner_email">rafa.henrique.freire@gmail.com</string>
+    <string name="app_tagline">hub pessoal para organizar projetos, ideias e registros com IA</string>
 </resources>
