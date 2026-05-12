@@ -1,4 +1,4 @@
-package com.ifpr.androidapptemplate
+package com.rafaelfreire.rafaelhub
 
 import org.junit.Test
 

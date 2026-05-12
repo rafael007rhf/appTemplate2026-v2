@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ai_logic_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@drawable/bg_screen_ivory">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assistente de Ideias"
+            android:textColor="@color/forest_green"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textAlignment="center" />
+
+        <ImageView
+            android:id="@+id/bitmapImageView"
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:layout_marginTop="18dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_card_soft"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/gallery_thumb"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:contentDescription="Selecionar imagem" />
+
+        <Button
+            android:id="@+id/btn_select_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecionar imagem"
+            android:textAllCaps="false"
+            app:backgroundTint="@color/muted_gold"
+            android:textColor="@color/graphite"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/prompt_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="top"
+            android:hint="Peça uma análise, resumo ou ideia para seu projeto"
+            android:background="@drawable/bg_input_soft"
+            android:textColor="@color/graphite"
+            android:textColorHint="@color/text_secondary"
+            android:inputType="textMultiLine"
+            android:minHeight="110dp" />
+
+        <Button
+            android:id="@+id/btn_generate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gerar insight"
+            android:textAllCaps="false"
+            app:backgroundTint="@color/forest_green" />
+
+        <TextView
+            android:id="@+id/result_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_card_soft"
+            android:text="O resultado aparecerá aqui."
+            android:textColor="@color/graphite"
+            android:textSize="16sp" />
+    </LinearLayout>
+</LinearLayout>

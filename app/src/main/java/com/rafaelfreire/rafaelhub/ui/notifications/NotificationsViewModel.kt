@@ -1,13 +1,13 @@
-package com.ifpr.androidapptemplate.ui.dashboard
+package com.rafaelfreire.rafaelhub.ui.notifications
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 
-class DashboardViewModel : ViewModel() {
+class NotificationsViewModel : ViewModel() {
 
     private val _text = MutableLiveData<String>().apply {
-        value = "This is dashboard Fragment"
+        value = "Insights do RafaelHub"
     }
     val text: LiveData<String> = _text
 }
